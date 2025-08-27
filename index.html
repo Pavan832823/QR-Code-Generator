@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator | CodingNepal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>QR Code Generator</h1>
+    <p>Enter text/URL or upload a file</p>
+  </header>
+
+  <div class="wrapper">
+    <div class="form">
+      <input type="text" placeholder="Enter text or URL here">
+      <p style="text-align:center;margin:10px 0;">OR</p>
+      <input type="file" id="fileInput">
+      <button id="generateBtn">Generate QR Code</button>
+      <button id="downloadBtn" style="display:none; background:#3498DB;">Download QR Code</button>
+    </div>
+    <div class="qr-code">
+      <img decoding="async" src="" alt="qr-code">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
